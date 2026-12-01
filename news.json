@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-11-30T05:15:29.514Z",
+  "updatedAt": "2026-12-01T13:09:34.648Z",
   "count": 3,
   "items": [
     {
-      "title": "ビットコインETF、8日連続流出。11月は過去最大の57.8億ドル",
-      "link": "https://crypto-times.jp/news-bitcoin-etf-8-day-outflow-november-record/",
-      "pubDate": "Sat, 28 Nov 2026 11:00:00 +0000",
+      "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+      "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 01 Dec 2026 12:47:02 +0000",
+      "source": "CoinTelegraph"
+    },
+    {
+      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+      "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 01 Dec 2026 08:49:40 +0000",
+      "source": "CoinTelegraph"
+    },
+    {
+      "title": "ビットコイン29％下落でもクジラが積み増し、過去と異なる動き",
+      "link": "https://crypto-times.jp/news-bitcoin-whales-accumulate-drop/",
+      "pubDate": "Tue, 01 Dec 2026 03:13:51 +0000",
       "source": "CRYPTO TIMES"
-    },
-    {
-      "title": "世界初のシャリア準拠BTC現物ETF、マレーシアで12月2日上場へ",
-      "link": "https://bittimes.net/news/233737.html",
-      "pubDate": "Sat, 28 Nov 2026 03:06:04 +0000",
-      "source": "BITTIMES"
-    },
-    {
-      "title": "ビットコインがスーパーサイクル確立か、最高値突破なら20万3000ドルも視野に＝アナリスト",
-      "link": "https://coinpost.jp/?p=749833",
-      "pubDate": "Sat, 28 Nov 2026 06:12:41 +0900",
-      "source": "CoinPost"
     }
   ]
 }
