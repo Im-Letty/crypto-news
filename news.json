@@ -1,13 +1,7 @@
 {
-  "updatedAt": "2026-12-12T13:00:31.317Z",
+  "updatedAt": "2026-12-13T10:53:19.286Z",
   "count": 3,
   "items": [
-    {
-      "title": "ゴールドマン・サックス、運用会社買収後にビットコイン収益型ETFの申請を取り下げ",
-      "link": "https://coinpost.jp/?p=751881",
-      "pubDate": "Sat, 12 Dec 2026 05:55:14 +0900",
-      "source": "CoinPost"
-    },
     {
       "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
       "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -15,10 +9,16 @@
       "source": "CoinTelegraph"
     },
     {
-      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-      "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 11 Dec 2026 00:55:47 +0000",
-      "source": "CoinTelegraph"
+      "title": "Ledger、旧BTCアプリに脆弱性「約1,200BTC」が流出危機か",
+      "link": "https://bittimes.net/news/235138.html",
+      "pubDate": "Sat, 12 Dec 2026 04:09:38 +0000",
+      "source": "BITTIMES"
+    },
+    {
+      "title": "元リップル幹部「15年前から想定」BTC懸念とXRPレジャー開発理由に言及",
+      "link": "https://bittimes.net/news/235145.html",
+      "pubDate": "Sat, 12 Dec 2026 03:23:50 +0000",
+      "source": "BITTIMES"
     }
   ]
 }
