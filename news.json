@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-13T10:53:19.286Z",
+  "updatedAt": "2026-12-14T11:39:24.201Z",
   "count": 3,
   "items": [
     {
-      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 11 Dec 2026 17:05:44 +0000",
+      "title": "ビットコインETFに922億円純流入｜1本に978億円、他11本は流出超",
+      "link": "https://crypto-times.jp/news-bitcoin-etf-weekly-flows/",
+      "pubDate": "Mon, 14 Dec 2026 03:04:22 +0000",
+      "source": "CRYPTO TIMES"
+    },
+    {
+      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+      "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 14 Dec 2026 07:36:02 +0000",
       "source": "CoinTelegraph"
     },
     {
-      "title": "Ledger、旧BTCアプリに脆弱性「約1,200BTC」が流出危機か",
-      "link": "https://bittimes.net/news/235138.html",
-      "pubDate": "Sat, 12 Dec 2026 04:09:38 +0000",
-      "source": "BITTIMES"
-    },
-    {
-      "title": "元リップル幹部「15年前から想定」BTC懸念とXRPレジャー開発理由に言及",
-      "link": "https://bittimes.net/news/235145.html",
-      "pubDate": "Sat, 12 Dec 2026 03:23:50 +0000",
-      "source": "BITTIMES"
+      "title": "ビットコイン週間下落率22.5％、FTX破綻週を上回る＝グラスノード",
+      "link": "https://coinpost.jp/?p=752032",
+      "pubDate": "Mon, 14 Dec 2026 15:30:08 +0900",
+      "source": "CoinPost"
     }
   ]
 }
