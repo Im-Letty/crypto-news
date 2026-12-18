@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-17T03:57:27.632Z",
+  "updatedAt": "2026-12-18T03:17:41.135Z",
   "count": 3,
   "items": [
     {
-      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 16:24:15 +0000",
+      "title": "【今日の仮想通貨】BTC一時690万円割れ、USDTがETHを抜き時価総額2位",
+      "link": "https://crypto-times.jp/news-crypto-update-20261217/",
+      "pubDate": "Thu, 17 Dec 2026 07:40:34 +0000",
+      "source": "CRYPTO TIMES"
+    },
+    {
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 20:05:06 +0000",
       "source": "CoinTelegraph"
     },
     {
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 21:47:40 +0000",
-      "source": "CoinTelegraph"
-    },
-    {
-      "title": "公開鍵が露出したビットコイン、約92万BTC減少　バイナンスなどが未使用アドレスへ移動＝クリプトクアント",
-      "link": "https://coinpost.jp/?p=752535",
-      "pubDate": "Thu, 17 Dec 2026 10:00:37 +0900",
-      "source": "CoinPost"
+      "title": "3メガバンクのステーブルコイン取引業の登録、金融庁が認める方向とNADA NEWS｜銀行で初、年度内の実取引に備え",
+      "link": "https://crypto-times.jp/news-megabanks-stablecoin-dealer-registration-fsa-1217/",
+      "pubDate": "Thu, 17 Dec 2026 16:15:00 +0000",
+      "source": "CRYPTO TIMES"
     }
   ]
 }
