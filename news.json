@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2027-01-01T04:42:21.619Z",
+  "updatedAt": "2027-01-02T04:07:55.804Z",
   "count": 3,
   "items": [
+    {
+      "title": "ビットコイン、年明けに一時754万円まで下落｜原油急騰と米金利5.2%が重しに",
+      "link": "https://crypto-times.jp/news-bitcoin-falls-46000-new-year-oil-yield-0102/",
+      "pubDate": "Sat, 02 Jan 2027 02:58:26 +0000",
+      "source": "CRYPTO TIMES"
+    },
+    {
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 01 Jan 2027 13:33:03 +0000",
+      "source": "CoinTelegraph"
+    },
     {
       "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
       "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 31 Dec 2026 08:38:29 +0000",
       "source": "CoinTelegraph"
-    },
-    {
-      "title": "ビットコイン急騰、4時間で56万円高｜利上げ逆風でもなぜ？",
-      "link": "https://crypto-times.jp/news-btc-four-hour-surge-1231/",
-      "pubDate": "Thu, 31 Dec 2026 03:00:00 +0000",
-      "source": "CRYPTO TIMES"
-    },
-    {
-      "title": "ビットコイン、史上初の2年連続下落　2027年の正月相場はショートカバーに期待｜仮想NISHI",
-      "link": "https://coinpost.jp/?p=753899",
-      "pubDate": "Fri, 01 Jan 2027 12:15:30 +0900",
-      "source": "CoinPost"
     }
   ]
 }
